@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DevOps Task Tracker</h1>
+        <p>Manage your daily DevOps activities</p>
+    </header>
+
+    <main>
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <input type="text" id="taskInput"
+                   placeholder="Enter your task">
+
+            <select id="taskStatus">
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <section class="task-list">
+            <h2>My Tasks</h2>
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
